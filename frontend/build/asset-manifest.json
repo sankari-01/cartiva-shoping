@@ -1,0 +1,30 @@
+{
+  "files": {
+    "main.css": "/static/css/main.b7762f8c.css",
+    "main.js": "/static/js/main.1ac63b82.js",
+    "static/media/logo.png": "/static/media/logo.783ad1c7b71b8b6effea.png",
+    "static/media/kids.png": "/static/media/kids.5a76cda0bd2940fe91d5.png",
+    "static/media/electronics.png": "/static/media/electronics.c3245fc5e6c095785d94.png",
+    "static/media/fashion.png": "/static/media/fashion.280fd2c8f7637aca622b.png",
+    "static/media/groceries.jpg": "/static/media/groceries.1d5cafdb375b10024230.jpg",
+    "static/media/mens.png": "/static/media/mens.e276b30c78211c6f2b28.png",
+    "static/media/payment-methods.svg": "/static/media/payment-methods.69e7ec34d1302e6b58b2cb1abe6b2f9c.svg",
+    "static/media/404-not-found.svg": "/static/media/404-not-found.f58b723c5e420e43683574327be5529a.svg",
+    "static/media/furniture.png": "/static/media/furniture.c167da994e4cf873c7f5.png",
+    "static/media/appliances.png": "/static/media/appliances.968e046c13701f2e1260.png",
+    "static/media/grocery.png": "/static/media/grocery.b684d799acd0d0375626.png",
+    "static/media/home.png": "/static/media/home.eb7132924aab6919441b.png",
+    "static/media/beauty.png": "/static/media/beauty.7d66ddbcf545e947bd6b.png",
+    "static/media/phone.png": "/static/media/phone.6039d584e2ddf5e9355e.png",
+    "static/media/travel.png": "/static/media/travel.19839bf1002d4c52057f.png",
+    "static/media/slick.svg": "/static/media/slick.2630a3e3eab21c607e21.svg",
+    "static/media/slick.eot": "/static/media/slick.a4e97f5a2a64f0ab1323.eot",
+    "static/media/slick.ttf": "/static/media/slick.c94f7671dcc99dce43e2.ttf",
+    "static/media/slick.woff": "/static/media/slick.295183786cd8a1389865.woff",
+    "index.html": "/index.html"
+  },
+  "entrypoints": [
+    "static/css/main.b7762f8c.css",
+    "static/js/main.1ac63b82.js"
+  ]
+}
